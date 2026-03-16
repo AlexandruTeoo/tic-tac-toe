@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="styles.css"/>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="app">
+        <div class="panel">
+            <div class="row">
+                <label>
+                    Player X
+                    <input id="p1" type="text" placeholder="Jake" maxlength="20"/>
+                </label>
+                <label>
+                    Player O
+                    <input id="p2" type="text" placeholder="David" maxlength="20"/>
+                </label>
+                <button id="startBtn">Start / Restart</button>
+            </div>
+            <div class="footer">
+                <div class = "status" id="status">Press Start to begin the game.</div>
+                <div class="pill" id="turnPill">Turn: -</div>
+            </div>
+            <div class = "hint">
+                Rules: click on an empty cell.
+            </div>
+            <div class="panel">
+                <div class="board" id="board" aria-label="Tic Tac Toe Board"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
